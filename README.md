@@ -1,4 +1,4 @@
-# react-native-gtm
+# dbbert
 React Native wrapper package for using native Google tag manager libraries on iOS and Android.
 
 ## Installation
@@ -10,10 +10,10 @@ React Native wrapper package for using native Google tag manager libraries on iO
     npm install -g rnpm 
     ```
 
-2. Install `react-native-gtm` by  `rnpm`.
+2. Install `dbbert` by  `rnpm`.
 
     ```
-    rnpm install react-native-gtm
+    rnpm install dbbert
     ```
 
 3. extra step for IOS native project: 
@@ -33,7 +33,7 @@ React Native wrapper package for using native Google tag manager libraries on iO
 ###openContainerWithId(containerId)
 Import the libaries and call `openContainerWithId` to create singleton instance.
     ```
-    import GoogleTagManager from 'react-native-gtm';
+    import GoogleTagManager from 'dbbert';
     
     (function initializeGA() {
 	    GoogleTagManager.openContainerWithId("GTM-XXXX")
