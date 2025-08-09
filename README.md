@@ -1,4 +1,4 @@
-# quickeSpark
+# Immer
 React Native wrapper package for using native Google tag manager libraries on iOS and Android.
 
 ## Installation
